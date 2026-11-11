@@ -1,3 +1,14 @@
+> **CultureReset fork of [Open-Dev-Society/OpenStock](https://github.com/Open-Dev-Society/OpenStock).** OpenStock is an open-source alternative to expensive market platforms. Track real-time prices, set personalized alerts, and explore detailed company insights — built openly, for everyone, forever free.
+>
+> - **Why it is here:** Saved for reference.
+> - **Does anything run from it:** No.
+> - **Changes:** The default branch has no CultureReset commits; it is upstream as of the last sync.
+> - **License:** AGPL-3.0, from upstream. For updates and issues, use [upstream](https://github.com/Open-Dev-Society/OpenStock).
+>
+> The upstream README follows unchanged.
+
+---
+
 <p align="center">
   Ca: B6F3rUqfPfPmHXeMJaVttkrP9tfy5Eq2MUAaubFxpump
 </p>
