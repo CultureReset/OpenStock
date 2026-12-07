@@ -1,11 +1,19 @@
-> **CultureReset fork of [Open-Dev-Society/OpenStock](https://github.com/Open-Dev-Society/OpenStock).** OpenStock is an open-source alternative to expensive market platforms. Track real-time prices, set personalized alerts, and explore detailed company insights — built openly, for everyone, forever free.
->
-> - **Why it is here:** Saved for reference.
-> - **Does anything run from it:** No.
-> - **Changes:** The default branch has no CultureReset commits; it is upstream as of the last sync.
-> - **License:** AGPL-3.0, from upstream. For updates and issues, use [upstream](https://github.com/Open-Dev-Society/OpenStock).
->
-> The upstream README follows unchanged.
+## About this copy (CultureReset)
+
+This is CultureReset's fork of **[Open-Dev-Society/OpenStock](https://github.com/Open-Dev-Society/OpenStock)** (default branch `main`). Upstream describes itself as: OpenStock is an open-source alternative to expensive market platforms. Track real-time prices, set personalized alerts, and explore detailed company insights — built openly, for everyone, forever free.
+
+- **Why it is here:** Saved for reference.
+- **Does anything run from it:** No.
+- **Sync state:** This copy branched from upstream commit `9677edd` (2026-09-21). Upstream `main` now has 136 commits that are not here, and this copy has 1 commit(s) that upstream does not have (checked 2026-12-07).
+- **License:** AGPL-3.0, from upstream. For updates and issues, use [upstream](https://github.com/Open-Dev-Society/OpenStock).
+
+### Changes made in this fork
+
+| Commit | Date | What it does |
+|---|---|---|
+| `fad2576` | 2026-11-11 | Added a short CultureReset note to the top of this README. This section replaces it. No code, config or other file was changed. |
+
+The upstream README follows unchanged.
 
 ---
 
